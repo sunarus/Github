@@ -56,3 +56,11 @@ python -m ghtool workflows install stale.yml --into /path/ke/repo
 - ❌ Tidak pernah force-push.
 - ❌ Tidak pernah mengedit/menutup issue atau PR — kecuali workflow `stale.yml`, yang berjalan di dalam GitHub Actions dan hanya berkomentar/menutup issue stale sesuai aturannya sendiri.
 - ❌ Tidak pernah meminta atau menyimpan token di file — `GITHUB_TOKEN` hanya dibaca dari environment.
+
+## Pemilik / Owner
+
+Dibuat oleh pemilik wallet publik `0xbb7ae3f19aafe374eecedec0d65611d445921826` (wallet mint NFT, profil OpenSea `defisniper`).
+
+## Lisensi
+
+MIT — lihat `LICENSE`.

@@ -1,0 +1,23 @@
+name: Close stale issues
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          days-before-stale: 60
+          days-before-close: 14
+          stale-issue-message: "Issue ini sudah 60 hari tanpa aktivitas dan ditandai stale. Issue akan ditutup otomatis dalam 14 hari kalau tidak ada kabar lagi."
+          close-issue-message: "Issue ini ditutup otomatis karena tidak ada aktivitas. Silakan buka issue baru kalau masalahnya masih ada."
+          stale-pr-message: "Pull request ini sudah 60 hari tanpa aktivitas dan ditandai stale."
+          exempt-issue-labels: "pinned,security"
+          exempt-pr-labels: "pinned,security"
